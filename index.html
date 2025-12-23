@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Happy Birthday Dad</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: #ffffff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 40px 30px;
+            max-width: 500px;
+            text-align: center;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        h1 {
+            font-size: 2.8em;
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+        }
+
+        h2 {
+            font-weight: normal;
+            font-size: 1.3em;
+            margin-bottom: 25px;
+            opacity: 0.9;
+        }
+
+        p {
+            font-size: 1.05em;
+            line-height: 1.7;
+            margin-bottom: 30px;
+        }
+
+        .signature {
+            font-size: 1.1em;
+            font-style: italic;
+            margin-top: 20px;
+        }
+
+        .heart {
+            color: #ff6b6b;
+            font-size: 1.8em;
+            animation: beat 1.5s infinite;
+            display: inline-block;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes beat {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.3);
+            }
+        }
+
+        /* Floating light effect */
+        .light {
+            position: absolute;
+            width: 8px;
+            height: 8px;
+            background: rgba(255, 255, 255, 0.8);
+            border-radius: 50%;
+            animation: float 10s linear infinite;
+        }
+
+        @keyframes float {
+            from {
+                transform: translateY(100vh);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(-10vh);
+                opacity: 1;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Decorative floating lights -->
+    <div class="light" style="left: 10%; animation-delay: 0s;"></div>
+    <div class="light" style="left: 30%; animation-delay: 2s;"></div>
+    <div class="light" style="left: 50%; animation-delay: 4s;"></div>
+    <div class="light" style="left: 70%; animation-delay: 1s;"></div>
+    <div class="light" style="left: 90%; animation-delay: 3s;"></div>
+
+    <div class="card">
+        <h1>Happy Birthday, Nanna</h1>
+        <h2>Thank you for being my strength and inspiration</h2>
+
+        <p>
+            On this special day, I just want to tell you how grateful I am
+            for everything you do. Your guidance, patience, and unconditional
+            support have shaped who I am today.
+            <br><br>
+            May your life be filled with good health, peace, and happiness.
+            You deserve the very best—today and always.
+        </p>
+
+        <div class="heart">❤</div>
+
+        <div class="signature">
+            With love,<br>
+            Samprada
+        </div>
+    </div>
+
+</body>
+</html>
